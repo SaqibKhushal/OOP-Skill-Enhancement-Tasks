@@ -1,4 +1,4 @@
-🚀 OOP Skill Enhancement Tasks in Java
+# 🚀 OOP Skill Enhancement Tasks in Java
 
 Welcome to my Object-Oriented Programming (OOP) skill enhancement journey using Java!
 This repository contains carefully crafted tasks that demonstrate and strengthen the core principles of OOP, including:
@@ -15,7 +15,7 @@ This repository contains carefully crafted tasks that demonstrate and strengthen
 
 ---
 
-🎯 Objective
+# 🎯 Objective
 
 The main goal of this repository is to practice and apply OOP concepts by solving real-world problems with modular, reusable, and well-structured code in Java.
 
@@ -29,11 +29,11 @@ Preparing for technical interviews and academic projects
 
 Building a strong foundation for future development in Java and other OOP languages
 
-📁 Folder Structure
+# 📁 Folder Structure
 
-💡 Topics Covered
+# 💡 Topics Covered
 
-Concept	Description
+# Concept	Description
 
 🧱 Classes & Objects	Understanding object creation and interaction
 🧬 Inheritance	Reusing and extending code across classes
@@ -43,13 +43,13 @@ Concept	Description
 
 🛠 Technologies Used
 
-Language: Java
+# Language: Java
 
 Tools: VS code
 
 Version Control: Git & GitHub
 
-📌 How to Use
+# 📌 How to Use
 
 1. Clone the repo
 
